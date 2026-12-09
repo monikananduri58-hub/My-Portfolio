@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Monika Nanduri — Computer Science Engineering student, developer, and technology enthusiast." />
+  <title>Monika Nanduri | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080b16;--panel:#101629;--panel2:#131c33;--text:#f4f6ff;--muted:#a7b0c7;--purple:#9b7bff;--cyan:#50d9ed;--line:rgba(255,255,255,.1);--max:1120px}
+    *{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 80% 5%,rgba(87,73,181,.19),transparent 32%),radial-gradient(ellipse at 5% 35%,rgba(35,151,173,.10),transparent 28%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}.container{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(8,11,22,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font:700 1.2rem 'Space Grotesk';letter-spacing:-.5px}.logo span{color:var(--cyan)}
+    .nav-links{display:flex;gap:27px;align-items:center;color:var(--muted);font-size:.91rem}.nav-links a:hover{color:var(--cyan)}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 11px;border-radius:9px;font-size:1.1rem}
+    .hero{min-height:660px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:50px;padding:85px 0 100px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--cyan);font-size:.83rem;letter-spacing:1.7px;text-transform:uppercase;font-weight:700;margin-bottom:22px}.eyebrow:before{content:'';width:25px;height:1px;background:var(--cyan)}
+    h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15}h1{font-size:clamp(2.8rem,6vw,5.1rem);letter-spacing:-3px;margin-bottom:20px}h1 .gradient,.gradient{background:linear-gradient(100deg,var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{max-width:620px;color:var(--muted);font-size:1.08rem}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 20px;border-radius:10px;font-weight:700;font-size:.92rem;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(100deg,#8064ef,#269bb8);border:0;color:white;box-shadow:0 10px 30px rgba(103,99,230,.2)}.btn:hover{transform:translateY(-3px)}.btn.secondary:hover{border-color:var(--cyan);color:var(--cyan)}
+    .hero-card{position:relative;padding:32px;border:1px solid rgba(155,123,255,.28);border-radius:24px;background:linear-gradient(145deg,rgba(22,31,57,.92),rgba(12,17,33,.92));box-shadow:0 25px 90px rgba(0,0,0,.25);overflow:hidden}.hero-card:before{content:'';position:absolute;width:220px;height:220px;border-radius:50%;background:rgba(80,217,237,.12);filter:blur(55px);right:-90px;top:-80px}.avatar{width:105px;height:105px;border-radius:28px;background:linear-gradient(135deg,var(--purple),var(--cyan));display:grid;place-items:center;font:700 2.3rem 'Space Grotesk';color:#08101c;margin-bottom:24px;position:relative}.hero-card h3{font-size:1.35rem;margin-bottom:8px}.hero-card p{font-size:.92rem}.mini-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.mini-tags span,.tag{font-size:.78rem;color:#d8dcf2;background:rgba(255,255,255,.06);border:1px solid var(--line);padding:6px 10px;border-radius:999px}
+    section{padding:86px 0}.section-head{margin-bottom:38px}.section-head .eyebrow{margin-bottom:12px}.section-head h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-1.3px}.section-head p{color:var(--muted);max-width:650px;margin-top:12px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.panel{background:linear-gradient(145deg,rgba(19,28,51,.88),rgba(13,19,36,.9));border:1px solid var(--line);border-radius:18px;padding:27px}.panel p{color:var(--muted)}.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}.fact{padding:15px;background:rgba(255,255,255,.035);border-radius:12px}.fact strong{display:block;color:var(--cyan);font:600 1rem 'Space Grotesk'}.fact span{font-size:.82rem;color:var(--muted)}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-card h3{font-size:1.08rem;margin-bottom:15px}.tags{display:flex;flex-wrap:wrap;gap:9px}.tag{border-radius:8px;padding:7px 10px}
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{padding:25px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(19,28,51,.88),rgba(13,19,36,.9));transition:.22s}.project:hover{transform:translateY(-5px);border-color:rgba(80,217,237,.4)}.project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.project-icon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:rgba(155,123,255,.15);color:var(--cyan);font-size:1.2rem}.project small{color:var(--cyan);letter-spacing:1px;text-transform:uppercase}.project h3{font-size:1.25rem;margin-bottom:10px}.project p{color:var(--muted);font-size:.93rem;margin-bottom:18px}.project .tags{margin-top:4px}
+    .timeline{border-left:1px solid rgba(80,217,237,.35);margin-left:9px;padding-left:27px}.timeline-item{position:relative;padding:0 0 28px}.timeline-item:before{content:'';position:absolute;left:-33px;top:7px;width:11px;height:11px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px rgba(80,217,237,.12)}.timeline-item h3{font-size:1.15rem}.timeline-item .meta{color:var(--cyan);font-size:.85rem;margin:5px 0}.timeline-item p{color:var(--muted)}
+    .contact-box{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:36px;border:1px solid rgba(155,123,255,.3);border-radius:20px;background:linear-gradient(110deg,rgba(115,84,218,.14),rgba(38,155,184,.1))}.contact-box h2{font-size:2rem;margin-bottom:10px}.contact-box p{color:var(--muted);max-width:570px}.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.socials a{border:1px solid var(--line);padding:9px 13px;border-radius:9px;color:#dce2f8;font-size:.88rem}.socials a:hover{border-color:var(--cyan);color:var(--cyan)}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;min-height:auto;padding:75px 0}.hero-card{max-width:520px}.skills-grid{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:600px){.nav-links{display:none;position:absolute;top:72px;left:0;right:0;padding:20px;background:#0c1222;border-bottom:1px solid var(--line);flex-direction:column;gap:17px}.nav-links.open{display:flex}.menu-btn{display:block}.container{width:min(100% - 30px,var(--max))}h1{letter-spacing:-1.8px}.about-grid,.projects-grid,.skills-grid{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}section{padding:65px 0}.contact-box{padding:25px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="container">
+    <a class="logo" href="#home">Monika<span>.</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main>
+  <section class="container hero" id="home">
+    <div>
+      <div class="eyebrow">Computer Science Engineering Student</div>
+      <h1>Hi, I'm<br><span class="gradient">Monika Nanduri.</span></h1>
+      <p>I'm a third-year B.Tech Computer Science Engineering student who enjoys building useful software, exploring AI-driven solutions, and creating intuitive digital experiences. I'm continuously learning and looking for opportunities to grow as a developer.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore My Work ↗</a><a class="btn secondary" href="#contact">Get in Touch</a></div>
+    </div>
+    <aside class="hero-card">
+      <div class="avatar">MN</div>
+      <h3>Developer in progress<span class="gradient">.</span></h3>
+      <p>Interested in software development, Python, AI/ML, and UI/UX design.</p>
+      <div class="mini-tags"><span>Problem Solving</span><span>Creative Thinking</span><span>Continuous Learning</span></div>
+    </aside>
+  </section>
+
+  <section id="about"><div class="container">
+    <div class="section-head"><div class="eyebrow">Get to know me</div><h2>About <span class="gradient">Me</span></h2><p>A curious learner with an interest in turning ideas into practical, user-friendly technology.</p></div>
+    <div class="about-grid">
+      <div class="panel"><h3>A little about my journey</h3><p style="margin-top:13px">I am pursuing a Bachelor of Technology in Computer Science Engineering. I enjoy learning programming concepts, working on academic and personal projects, and understanding how technology can solve real-world problems. My interests include Python development, artificial intelligence, web technologies, and user interface design.</p></div>
+      <div class="panel"><h3>Quick profile</h3><div class="facts"><div class="fact"><strong>B.Tech</strong><span>Computer Science</span></div><div class="fact"><strong>3rd Year</strong><span>Undergraduate</span></div><div class="fact"><strong>Python</strong><span>Programming</span></div><div class="fact"><strong>AI & UI/UX</strong><span>Areas of interest</span></div></div></div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="container">
+    <div class="section-head"><div class="eyebrow">What I work with</div><h2>My <span class="gradient">Skills</span></h2><p>Technologies and strengths I am developing through coursework, practice, and projects.</p></div>
+    <div class="skills-grid">
+      <div class="panel skill-card"><h3>Programming</h3><div class="tags"><span class="tag">Python</span><span class="tag">C</span><span class="tag">DSA Basics</span></div></div>
+      <div class="panel skill-card"><h3>Web Development</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
+      <div class="panel skill-card"><h3>Design & Tools</h3><div class="tags"><span class="tag">UI/UX Design</span><span class="tag">Git</span><span class="tag">GitHub</span></div></div>
+      <div class="panel skill-card"><h3>Areas of Interest</h3><div class="tags"><span class="tag">AI / ML</span><span class="tag">Generative AI</span><span class="tag">Flask</span></div></div>
+      <div class="panel skill-card"><h3>Core Strengths</h3><div class="tags"><span class="tag">Problem Solving</span><span class="tag">Communication</span><span class="tag">Teamwork</span></div></div>
+      <div class="panel skill-card"><h3>Learning</h3><div class="tags"><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Data Structures</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="container">
+    <div class="section-head"><div class="eyebrow">Things I've worked on</div><h2>Featured <span class="gradient">Projects</span></h2><p>A selection of academic and personal projects that reflect my interests in software, AI, and user-focused design.</p></div>
+    <div class="projects-grid">
+      <article class="project"><div class="project-top"><div class="project-icon">⌖</div><small>Python · Computer Vision</small></div><h3>Virtual Mouse</h3><p>A Python-based application that uses webcam input and hand gestures to control cursor movement, clicking, and scrolling through computer vision.</p><div class="tags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">Computer Vision</span></div></article>
+      <article class="project"><div class="project-top"><div class="project-icon">⌘</div><small>UI/UX · Student Support</small></div><h3>Campus Navigation & Student Support</h3><p>A student-focused interface concept designed to help users locate campus facilities, classrooms, and important student services through clear navigation.</p><div class="tags"><span class="tag">UI/UX</span><span class="tag">Prototyping</span><span class="tag">Navigation</span></div></article>
+      <article class="project"><div class="project-top"><div class="project-icon">✧</div><small>Flask · Learning Technology</small></div><h3>AI Tutor with Adaptive Learning</h3><p>An interactive learning platform concept that uses learner details and assessment performance to guide students through a structured learning roadmap.</p><div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">JavaScript</span></div></article>
+      <article class="project"><div class="project-top"><div class="project-icon">⌁</div><small>Research · Deep Learning</small></div><h3>ECG Arrhythmia Early Prediction</h3><p>A research project exploring patient-generalized early prediction of cardiac arrhythmias from ECG signals using self-supervised and temporal deep learning methods.</p><div class="tags"><span class="tag">ECG Signals</span><span class="tag">Deep Learning</span><span class="tag">PyTorch</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="container">
+    <div class="section-head"><div class="eyebrow">Learning & growth</div><h2>Education & <span class="gradient">Experience</span></h2><p>My academic background and ongoing professional learning.</p></div>
+    <div class="panel timeline">
+      <div class="timeline-item"><h3>B.Tech — Computer Science Engineering</h3><div class="meta">Undergraduate · Third Year</div><p>Building a foundation in programming, data structures, software development, and computer science concepts.</p></div>
+      <div class="timeline-item"><h3>Infosys Internship 7.0</h3><div class="meta">Programming Fundamentals in Python – Part 1</div><p>Learning core Python concepts, including data types, variables, operators, control statements, and loops.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="container"><div class="contact-box"><div><div class="eyebrow">Let's connect</div><h2>Have an opportunity or idea?</h2><p>I'm interested in connecting with people, learning from new experiences, and exploring opportunities in software development and technology.</p><div class="socials"><a href="https://linkedin.com/in/monika-nanduri-2494a4354" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/MonikaNanduri" target="_blank" rel="noopener">GitHub ↗</a><a href="https://monika-portfolio-flame.vercel.app" target="_blank" rel="noopener">Current Portfolio ↗</a></div></div><a class="btn primary" href="https://github.com/MonikaNanduri" target="_blank" rel="noopener">View GitHub ↗</a></div></div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> Monika Nanduri. Designed with curiosity and code.</div></footer>
+<script>
+  const menuBtn=document.getElementById('menuBtn');
+  const navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>navLinks.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
